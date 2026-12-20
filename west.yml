@@ -35,6 +35,8 @@ manifest:
       url-base: https://github.com/boschsensortec
     - name: eembc
       url-base: https://github.com/eembc
+    - name: krish2718
+      url-base: https://github.com/krish2718
 
   # If not otherwise specified, the projects below should be obtained
   # from the ncs remote.
@@ -64,8 +66,9 @@ manifest:
     # https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/zephyr/introduction/index.html
     # https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/zephyr/guides/modules.html
     - name: zephyr
+      remote: krish2718
       repo-path: sdk-zephyr
-      revision: ncs-v3.3.0
+      revision: nrf7x411-v3.3.0
       import:
         # In addition to the zephyr repository itself, NCS also
         # imports the contents of zephyr/west.yml at the above
@@ -236,6 +239,11 @@ manifest:
       revision: ae9f21960477636720a72ced869a6c342d502484
       groups:
         - doc-internal
+
+    - name: nrf_wifi
+      remote: krish2718
+      revision: nrf7x411-v3.3.0
+      path: modules/lib/nrf_wifi
 
     # Other third-party repositories.
     - name: cmock
